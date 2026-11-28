@@ -14,6 +14,8 @@ Python · pandas · NumPy · matplotlib · scikit-learn / XGBoost · SQLite · m
 ### How I work
 I test ideas against a benchmark, keep the results that lost, and write down what I learned.
 
+🌐 **[taijask.github.io](https://taijask.github.io)**: full research write-ups with charts  
+💼 [LinkedIn](https://www.linkedin.com/in/taijas/)  
 📫 tkhera99@gmail.com
 
 *Research only, not investment advice.*
