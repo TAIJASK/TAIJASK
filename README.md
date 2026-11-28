@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Taijashvi (Tejas) Khera
 
-<!--
-**TAIJASK/TAIJASK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance professional in Canada who designs and builds **quantitative market research tools in Python**: I come up with the ideas and hypotheses, then build and test them (with AI-assisted coding).
 
-Here are some ideas to get you started:
+### What I research
+- **Sector and ETF money-flow rotation**: weekly and multi-week rebalancing studies across a 184-ETF universe, benchmarked against SPY and the S&P 500
+- **Volatility-regime rulebooks**: VIX-based scanners that switch rules by market regime
+- **Intraday backtesting**: a Polygon to SQLite pipeline testing thousands of trades, which taught me that win rate is not edge
+- **Momentum, oversold and relative-value screens**, volatility-targeted baskets, and portfolio-construction experiments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolkit
+Python · pandas · NumPy · matplotlib · scikit-learn / XGBoost · SQLite · market-data APIs (Polygon, FMP) · Jupyter / Colab
+
+### How I work
+I test ideas against a benchmark, keep the results that lost, and write down what I learned.
+
+📫 tkhera99@gmail.com
+
+*Research only, not investment advice.*
+
+
+
+
+
+
+
+
+
+
+
+
+
