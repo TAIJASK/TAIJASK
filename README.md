@@ -1,34 +1,18 @@
-# Hi, I'm Taijashvi (Taijas) Khera
+# Hi, I'm Taijashvi Khera
 
-Finance professional in Canada who designs and builds **quantitative market research tools in Python**: I come up with the ideas and hypotheses, then build and test them (with AI-assisted coding).
+I work in banking and investment operations in Canada. On the side, I research how markets behave, using Python.
 
-### What I research
-- **Sector and ETF money-flow rotation**: weekly and multi-week rebalancing studies across a 184-ETF universe, benchmarked against SPY and the S&P 500
-- **Volatility-regime rulebooks**: VIX-based scanners that switch rules by market regime
-- **Intraday backtesting**: a Polygon to SQLite pipeline testing thousands of trades, which taught me that win rate is not edge
-- **Momentum, oversold and relative-value screens**, volatility-targeted baskets, and portfolio-construction experiments
-
-### Toolkit
-Python · pandas · NumPy · matplotlib · scikit-learn / XGBoost · SQLite · market-data APIs (Polygon, FMP) · Jupyter / Colab
+### What I look at
+- **Where money is moving between market sectors**, and whether following it beats the S&P 500
+- **How markets behave when fear rises**, using the VIX
+- **Simple trading rules tested on past data**, including why a high win rate does not mean a strategy makes money
+- **How much leverage, gold or shorting changes a portfolio’s return and its worst loss**
 
 ### How I work
-I test ideas against a benchmark, keep the results that lost, and write down what I learned.
+I write the rule down first, test it on past data, and publish the result, including the ones that lost. I use Python (pandas, NumPy) and AI coding assistants to help build the tests.
 
-🌐 **[taijask.github.io](https://taijask.github.io)**: full research write-ups with charts  
+🌐 **[taijask.github.io](https://taijask.github.io)**: short write-ups, each starting with a plain summary  
 💼 [LinkedIn](https://www.linkedin.com/in/taijas/)  
 📫 tkhera99@gmail.com
 
-*Research only, not investment advice.*
-
-
-
-
-
-
-
-
-
-
-
-
-
+*Educational research, not investment advice. Past-data tests are not a track record.*
