@@ -1,4 +1,4 @@
-# Hi, I'm Taijashvi (Tejas) Khera
+# Hi, I'm Taijashvi (Taijas) Khera
 
 Finance professional in Canada who designs and builds **quantitative market research tools in Python**: I come up with the ideas and hypotheses, then build and test them (with AI-assisted coding).
 
